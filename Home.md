@@ -20,6 +20,10 @@ Vartojimo aprašas: Įrangai įsijungus iškylą ekranas su dviejais pasirinkima
 
 Atlikti darbai:
 Grafinės sąsajos kodavimas ir dizainas: 	Augustinas, Alanas
+
 Dokumentaciją, rezultatų ir testavimų sekimas:	Andrius ir Vytas
+
 Testavimas:	                                Visi komandos nariai kartu
+
 Kodavimas:	                                Visi komandos nariai kartu
+
