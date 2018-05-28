@@ -32,11 +32,17 @@ Programos naudojimo instrukcija:
 Nusvėrus pagrindinį jungtuką įsijungia ekranas. Dėl saugumo kiekvienam žaidėjui, ir kad būtų pasirenkama norima įtampa, žaidimo pradėti negalėsite nenustačius nustatymų („Settings“). Paspaudus Settings yra nukreipiama į pirmąjį nustatymų langą kuriame yra dviejų nustatymų pasirinkimai: žaidėjų ir raundų kiekis. Perėjimui į kitą langą, yra būtina pasirinkti žaidėjų kiekį (2,3 arba 4). 
 
 Perėjus į kitą langą bus galima pasirinkti įtampą tarp 4 lygių vartotojui (tik kūrėjai ir inžinieriai gali leisti naudoti 5 lygį). Spaudinėjant baterijos ikona keičiasi lygiai:
+
 •	Tickle – (1.38 V)
+
 •	Pinch – (1.8 V)
+
 •	Bite – ( 2.3 V)
+
 •	Shock – (2.6 V)
+
 •	Extreme (reikia leidimo) – (2.6V-6V)
+
 Paspaudus „Finish“ nustatymai išsaugomi ir galima pradėti žaidimą.
 Paspaudus „Start“ ekranas persikelia į pagrindinį žaidimo ekraną, kuriame išspausdinama žaidėjai pagal spalvas ir šalia jų taškų kiekis. Viską uždengia kitas „Start“ mygtukas, tad žaidimas galutinai pradeda veikti tik jį nuspaudus.
 
