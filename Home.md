@@ -9,7 +9,7 @@ Vytas Šilkaitis
 That's A Shocker - kuriamas interaktyvus bei saugus azartinis žaidimas, žaidžiamas nuo 2 iki 4 žmonių. Žaidimo esmė - esančioje platformoje greičiau nei priešininkai sureguoti į beužsidegančia šviesą. Laiku ir pirmas suregavęs žaidėjas gauna tašką, o priešininkam tenka maža elektros srovė, kaip baudos taškai.
 
 Grafinė vartotojo sąsaja:
-![](https://image.ibb.co/g3RGyJ/Be_pavadinimo.png)
+![](https://image.ibb.co/cVFsqy/Untitled.png)
 
 Vartotojo grafinei sąsaja perteiksime TFT ekranu 2.4`` istrižainės. Supaprastinti jos kurimą naudojome „Nextion editor“ programą, pritaikytą šiam ekranui. 
 
