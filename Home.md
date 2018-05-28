@@ -50,3 +50,19 @@ Nuspaudus „Start“ mygtuką pradeda mirksėti lemputė intervalais tarp 0,1s 
 
 Pasibaigus raundui, skiriama trijų sekundžių pertrauka iki kol vėl prasidės žaidimas. Kuomet baigiasi visi raundai, už kelių sekundžių ekranas persijungia į menių ekraną kuriame vėl reikia iš naujo eiti į nustatymus.
 
+Saugumo instrukcija:
+
+•	Jeigu esate naujas žaidėjas tai pirmiausia pasirinkite mažiausios įtampos lygį. Didinti įtampą tik tada jeigu esate įsitikine, kad jum neskaudės.
+
+•	Neliesti kitų žmonių kol laikote „pelytę“.
+
+•	Nenaudoti išgėrus ar aspvaigus nuo kitų medžiagų.
+
+•	Laikyti prietaisą atokiau nuo vandens šaltinių.
+
+•	Nežaisti šlapiom rankom.
+
+•	Nekarpyti bei nejunginėtų prietaiso laidų.
+
+•	Neliesti daugiau nei vienos „pelytės“ vienu metu.
+
